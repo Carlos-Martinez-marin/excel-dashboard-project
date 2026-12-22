@@ -2,19 +2,23 @@
 
 # Panel de accesos en Excel
 
-Ejercicio de análisis de 20 eventos sintéticos de acceso. El libro contiene datos de origen y un panel con fórmulas y gráfico.
+Libro de análisis con 20 eventos sintéticos de acceso. La hoja Eventos conserva los datos y la hoja Panel resume el volumen y los fallos mediante fórmulas y un gráfico.
 
-![Vista de los datos sintéticos](vista.svg)
+![Vista estática del panel](vista.svg)
 
-## Archivos
+La imagen representa los datos incluidos en el libro.
 
-| Archivo | Contenido |
-|---|---|
-| [panel-accesos.xlsx](panel-accesos.xlsx) | Libro con las hojas Panel y Eventos |
-| [eventos.csv](eventos.csv) | Datos sintéticos en UTC |
+## Qué muestra
 
-## Comprobación
+El panel resume 20 eventos, 12 fallos y una tasa del 60 %. Por día, los totales son 10, 6 y 4 y los fallos 6, 3 y 3. La comparación ayuda a localizar días con mayor proporción de fallos.
 
-El panel resume 20 eventos y 12 fallos. Por día, los totales son 10, 6 y 4 y los fallos son 6, 3 y 3. Revisa las fórmulas de la hoja Panel y compáralas con la hoja Eventos.
+## Revisar el libro
 
-Las fórmulas usan el intervalo de los 20 registros incluidos. Si añades filas, amplía los rangos de las fórmulas y del gráfico. El ejercicio se preparó con asistencia de IA.
+1. Abre [panel-accesos.xlsx](panel-accesos.xlsx).
+2. Compara los totales de Panel con las filas de Eventos.
+3. Revisa las fórmulas y el gráfico para comprobar los rangos usados.
+
+[eventos.csv](eventos.csv) contiene los datos de origen en UTC. Las fórmulas y el gráfico están definidos para las 20 filas incluidas. Si añades registros, amplía sus rangos.
+
+El ejercicio se preparó con asistencia de IA.
+
