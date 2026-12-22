@@ -20,5 +20,5 @@ El panel resume 20 eventos, 12 fallos y una tasa del 60 %. Por día, los totales
 
 [eventos.csv](eventos.csv) contiene los datos de origen en UTC. Las fórmulas y el gráfico están definidos para las 20 filas incluidas. Si añades registros, amplía sus rangos.
 
-El ejercicio se preparó con asistencia de IA.
+El proyecto se preparó con asistencia de IA.
 
